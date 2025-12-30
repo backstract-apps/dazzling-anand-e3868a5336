@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dazzling-anand-e3868a5336-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: dazzling-anand-e3868a5336
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
